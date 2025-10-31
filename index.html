@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prem Keshari | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0d1117, #161b22);
+      color: #e6edf3;
+    }
+    header {
+      text-align: center;
+      padding: 100px 20px 60px;
+      background: linear-gradient(90deg, #1f2937, #111827);
+      border-bottom: 2px solid #58a6ff;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+    h1 {
+      font-size: 3.5em;
+      margin-bottom: 10px;
+      background: linear-gradient(90deg, #58a6ff, #9b59b6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    h2 {
+      color: #9ca3af;
+      font-weight: normal;
+      margin-bottom: 20px;
+    }
+    p.tagline {
+      color: #58a6ff;
+      font-size: 1.2em;
+      margin-top: 5px;
+    }
+    .section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 30px;
+      background: rgba(22, 27, 34, 0.9);
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 25px rgba(88, 166, 255, 0.3);
+    }
+    h3 {
+      color: #58a6ff;
+      border-left: 4px solid #58a6ff;
+      padding-left: 10px;
+      margin-bottom: 15px;
+    }
+    .skills {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    .skill {
+      background: #21262d;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 500;
+      border: 1px solid #30363d;
+      transition: background 0.3s;
+    }
+    .skill:hover {
+      background: #58a6ff;
+      color: #0d1117;
+    }
+    a {
+      color: #58a6ff;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      padding: 40px 0;
+      color: #8b949e;
+      background: #0d1117;
+      border-top: 1px solid #30363d;
+    }
+    @media (max-width: 600px) {
+      h1 { font-size: 2.5em; }
+      .section { margin: 20px; padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Prem Keshari</h1>
+    <h2>Computer Science Student</h2>
+    <p class="tagline">Web Designing & Full Stack Development Enthusiast</p>
+  </header>
+
+  <section class="section">
+    <h3>About Me</h3>
+    <p>I am a Computer Science Student and currently I am pursuing my UG course at IIT Patna. My interests are web designing and full stack development. I am passionate about learning new technologies and creating modern, user-friendly web experiences.</p>
+  </section>
+
+  <section class="section">
+    <h3>Top 3 Skills</h3>
+    <div class="skills">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">Python</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3>Contact</h3>
+    <p>Email: <a href="mailto:premkeshri29@gmail.com">premkeshri29@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Prem Keshari | Dark Theme Portfolio</p>
+  </footer>
+</body>
+</html>
